@@ -4,11 +4,11 @@
 ## Docs
 
 * 공통 가이드
-  * [Quickstart Guide](https://github.com/Wiznet/wiznet-iot-shield-kr/blob/master/docs/quickstartguide_standalone_mode.md)
-  * [Hardware Guide](https://github.com/Wiznet/wiznet-iot-shield-hardware-kr/blob/master/docs/wiot_hw_overview_n_settings.md)
+  * [Quickstart 가이드](https://github.com/Wiznet/wiznet-iot-shield-kr/blob/master/docs/quickstartguide_standalone_mode.md)
+  * [Hardware 가이드](https://github.com/Wiznet/wiznet-iot-shield-hardware-kr/blob/master/docs/wiot_hw_overview_n_settings.md)
 
 * 플랫폼 공통 가이드
-  * [SKT Thingplug Guide](https://github.com/Wiznet/wiznet-iot-shield-kr/blob/master/docs/thingplug_guide_common.md)
+  * [SKT Thingplug 가이드](https://github.com/Wiznet/wiznet-iot-shield-kr/blob/master/docs/thingplug_guide_common.md)
 
 * 개발 환경 구축 및 시작하기
   * [MBED 기반으로 Cat.M1 디바이스 개발 시작하기](https://github.com/Wiznet/wiznet-iot-shield-mbed-kr/blob/master/docs/mbed_get_started.md)
