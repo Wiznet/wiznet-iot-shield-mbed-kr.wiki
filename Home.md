@@ -1,6 +1,8 @@
+# WIZnet IoT Shield for Arm MBED Wiki
+
 **Arm MBED 기반의 WIZnet IoT Shield Cat.M1 응용 개발 시 도움이 될 문서들의 모음입니다.**
 
-# Docs
+## Docs
 
 * 공통 가이드
   * [Quickstart 가이드](https://github.com/Wiznet/wiznet-iot-shield-kr/blob/master/docs/quickstartguide_standalone_mode.md)
@@ -25,8 +27,8 @@
   * AWS 연동하기
   * Azure 연동하기
 
-# Youtube
+## Youtube
 
-## Arm MBED 기반으로 Cat.M1 응용 개발 시작하기
+### Arm MBED 기반으로 Cat.M1 응용 개발 시작하기
 
 [![Watch the video](https://github.com/Wiznet/wiznet-iot-shield-mbed-kr/blob/master/docs/imgs/youtube_mbed_gettingstarted.png)](https://youtu.be/bsrNez7uaf8)
