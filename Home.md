@@ -22,10 +22,10 @@
   * [SMS 활용하기](https://github.com/Wiznet/wiznet-iot-shield-mbed-kr/blob/master/docs/mbed_guide_bg96_sms.md)
   * [PSM 설정하기](https://github.com/Wiznet/wiznet-iot-shield-mbed-kr/blob/master/docs/mbed_guide_bg96_psm.md)
 
-* 클라우드 서비스 연동 가이드 (준비 중)
-  * SKT Thingplug 활용하기
-  * AWS 연동하기
-  * Azure 연동하기
+* 클라우드 서비스 연동 가이드
+  * [SKT Thingplug 활용하기](https://github.com/Wiznet/wiznet-iot-shield-mbed-kr/blob/master/docs/mbed_guide_bg96_cloud_thingplug.md)
+  * [Amazon AWS 연동하기](https://github.com/Wiznet/wiznet-iot-shield-mbed-kr/blob/master/docs/mbed_guide_bg96_cloud_aws.md)
+  * MS Azure 연동하기 (준비 중)
 
 ## Youtube
 
