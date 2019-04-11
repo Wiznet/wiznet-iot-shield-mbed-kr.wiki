@@ -27,7 +27,7 @@
   * [Amazon AWS 연동하기](https://github.com/Wiznet/wiznet-iot-shield-mbed-kr/blob/master/docs/mbed_guide_bg96_cloud_aws.md)
   * MS Azure 연동하기 (준비 중)
 
-## Youtube
+## YouTube
 
 ### Arm MBED 기반으로 Cat.M1 응용 개발 시작하기
 
